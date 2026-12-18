@@ -11,6 +11,7 @@ Collection of [Pi Coding Agent](https://pi.dev) extensions for AI-assisted devel
 | **pi-session-memory** | Session memory extension — tracks tool usage, phase transitions, knowledge patterns. Auto-injects memory context into system prompt | none | `/memory-scan`, `/memory-status`, `?memory` quick query |
 | **pi-subagent** | Generic sub-agent runner — spawn isolated Pi sub-sessions with timeout, configurable token scanning, and artifact collection | none | Class library (SubagentRunner, TokenPattern) |
 | **pi-workspace-guard** | Workspace boundary guard — persist workspace root to `~/.pi/`, enforce path limits, check project trust | none | Class library (WorkspaceGuard) |
+| **pi-ask-user** | Ask-user tool — structured multiple-choice questions asked one at a time, with custom free-text input | none | `ask_user` tool |
 
 ## Architecture
 
@@ -84,6 +85,9 @@ ln -sf "$PWD/pi-todo" ~/.pi/agent/extensions/pi-todo
 
 # pi-session-memory (/memory-scan, memory auto-inject)
 ln -sf "$PWD/pi-session-memory" ~/.pi/agent/extensions/pi-session-memory
+
+# pi-ask-user (ask_user tool)
+ln -sf "$PWD/pi-ask-user" ~/.pi/agent/extensions/pi-ask-user
 
 # pi-ai-system (workflow commands) — requires pi-subagent, pi-workspace-guard, and pi-todo
 cd pi-ai-system && npm install && cd ..

@@ -1,0 +1,23 @@
+{
+  "name": "pi-ask-user",
+  "version": "0.1.0",
+  "description": "Lightweight ask_user tool for Pi — ask one or more multiple-choice questions one at a time, with custom free-text input",
+  "main": "index.ts",
+  "keywords": [
+    "pi-package"
+  ],
+  "pi": {
+    "name": "pi-ask-user",
+    "description": "Ask-user tool — structured multiple-choice questions with custom input support",
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "dependencies": {
+    "@earendil-works/pi-coding-agent": "latest",
+    "typebox": "^1.1.24"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
